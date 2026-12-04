@@ -1,13 +1,13 @@
 {
  "h1": {
-  "score": 1,
+  "score": 0,
   "space": false,
-  "momentum": true,
+  "momentum": false,
   "pattern": false,
   "detail": {
-   "pos": 70.7,
+   "pos": 69.6,
    "shadow": 45.9,
-   "cross": true,
+   "cross": false,
    "diverge": false,
    "engulf": false,
    "close": 802.66,
@@ -34,11 +34,11 @@
   "allow": false,
   "label": "趋势向下，做T信号已关闭",
   "close": 802.66,
-  "ma20d": 793.79,
-  "ma60d": 854.76,
+  "ma20d": 793.83,
+  "ma60d": 854.77,
   "gap60": -6.1,
   "bars": 123
  },
- "generated": "2026-12-04 16:15:23",
+ "generated": "2026-12-04 23:23:54",
  "source": "沪金主力 AU0 60m（内盘时段，跨市场代理）"
 }
