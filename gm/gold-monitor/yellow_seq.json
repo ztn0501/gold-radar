@@ -624,10 +624,10 @@
   "hold": 10
  },
  "cur": {
-  "date": "2026-12-07",
-  "close": 3780.9,
-  "ma60": 4006.48,
-  "gap": -5.63,
+  "date": "2026-12-08",
+  "close": 3758.66,
+  "ma60": 3997.56,
+  "gap": -5.98,
   "score": 0,
   "denom": 4,
   "space": false,
@@ -640,20 +640,20 @@
   "nextSeq": 3,
   "lastDate": "2026-12-01",
   "lastSeq": 3,
-  "sinceDays": 4,
+  "sinceDays": 5,
   "deep": true,
   "firstDate": "2026-10-26",
   "firstLow": 3978.12,
   "firstClose": 4016.97,
   "firstATR": 66.5,
   "stopLow": 3845.13,
-  "daysSinceFirst": 30,
+  "daysSinceFirst": 31,
   "roundEvents": 1,
   "goldDate": null,
   "goldGap": null,
   "exempt": false,
   "exemptWait": 20,
-  "ma20": 3728.51,
+  "ma20": 3714.81,
   "ma20Above60": false
  }
 }
