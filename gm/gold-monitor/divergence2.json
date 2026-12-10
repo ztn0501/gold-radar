@@ -2,19 +2,19 @@
  {
   "date": "2026-02-02",
   "low": 4401.58,
-  "dif": 169.3212278137762,
+  "dif": 169.32127474219578,
   "swing": {
    "prev_date": "2025-12-31",
    "prev_low": 4274.44,
-   "prev_dif": 65.51941735589207,
+   "prev_dif": 65.51967248397978,
    "lower_low": false,
    "higher_dif": true,
    "is": false
   },
   "area": {
    "prev2_date": "2025-11-18",
-   "area_now": 57.96328068341808,
-   "area_prev": 72.37541608281873,
+   "area_now": 57.96412015881171,
+   "area_prev": 72.38556242717506,
    "lower_low": false,
    "smaller_area": true,
    "is": false
@@ -25,19 +25,19 @@
  {
   "date": "2026-03-23",
   "low": 4099.02,
-  "dif": -101.64564158016947,
+  "dif": -101.64563840618757,
   "swing": {
    "prev_date": "2026-03-03",
    "prev_low": 4996.33,
-   "prev_dif": 105.57858783328629,
+   "prev_dif": 105.57859715588802,
    "lower_low": true,
    "higher_dif": false,
    "is": false
   },
   "area": {
    "prev2_date": "2026-02-17",
-   "area_now": 921.3067284376708,
-   "area_prev": 141.42405600444587,
+   "area_now": 921.3068007743614,
+   "area_prev": 141.42413163781055,
    "lower_low": true,
    "smaller_area": false,
    "is": false
@@ -48,19 +48,19 @@
  {
   "date": "2026-06-24",
   "low": 3959.04,
-  "dif": -115.85303670974463,
+  "dif": -115.85303668999222,
   "swing": {
    "prev_date": "2026-06-11",
    "prev_low": 4023.85,
-   "prev_dif": -109.076948339517,
+   "prev_dif": -109.07694830003038,
    "lower_low": true,
    "higher_dif": false,
    "is": false
   },
   "area": {
    "prev2_date": "2026-05-28",
-   "area_now": 179.67898502863358,
-   "area_prev": 255.52699408293185,
+   "area_now": 179.67898526079946,
+   "area_prev": 255.52699462131153,
    "lower_low": true,
    "smaller_area": true,
    "is": true
@@ -71,19 +71,19 @@
  {
   "date": "2026-10-23",
   "low": 3975.7,
-  "dif": -57.161978081294365,
+  "dif": -57.16197808127072,
   "swing": {
    "prev_date": "2026-10-07",
    "prev_low": 4066.36,
-   "prev_dif": -61.95812682158066,
+   "prev_dif": -61.95812682151973,
    "lower_low": true,
    "higher_dif": true,
    "is": true
   },
   "area": {
    "prev2_date": "2026-09-28",
-   "area_now": 59.72114458363366,
-   "area_prev": 277.0131636797589,
+   "area_now": 59.7211445838721,
+   "area_prev": 277.01316368027733,
    "lower_low": true,
    "smaller_area": true,
    "is": true
