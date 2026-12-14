@@ -943,17 +943,17 @@
  },
  {
   "name": "④ 当前",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "day": {
-   "d": "2026-12-11",
-   "c": 3729.7,
-   "score": 1,
+   "d": "2026-12-14",
+   "c": 3665.67,
+   "score": 0,
    "denom": 4,
    "space": {
-    "pos60": 31.67962870045158,
-    "ma20": 3689.803,
-    "lower": 3494.8094938414615,
-    "dev20": 1.0812772389203418,
+    "pos60": 25.179871272213983,
+    "ma20": 3680.2745000000004,
+    "lower": 3500.731960363846,
+    "dev20": -0.396831812409655,
     "below_lower": false,
     "ok": false
    },
@@ -970,69 +970,25 @@
    "pattern": {
     "small": false,
     "streak": 0,
-    "no_new_low": false,
-    "body_pct": 46.92635423006675,
+    "no_new_low": true,
+    "body_pct": 68.33583529916348,
     "engulf": false,
     "big_yang": false,
     "ok": false
    },
    "volume": {
-    "vol": 455916,
-    "vol_ma20": 316980.7,
-    "ratio": 1.4383083891227446,
+    "vol": 327805,
+    "vol_ma20": 327350.8,
+    "ratio": 1.0013875023369425,
     "dry": false,
-    "mild_up": true,
+    "mild_up": false,
     "blowoff": false,
-    "pct": 1.2762375431069506,
+    "pct": -1.7167600611309175,
     "measured": true,
-    "ok": true
+    "ok": false
    }
   },
   "window": [
-   {
-    "d": "2026-12-09",
-    "c": 3832.58,
-    "score": 1,
-    "denom": 4,
-    "space": {
-     "pos60": 41.72688492573368,
-     "ma20": 3707.0505000000003,
-     "lower": 3481.7200965054876,
-     "dev20": 3.3862365781097297,
-     "below_lower": false,
-     "ok": false
-    },
-    "momentum": {
-     "prev_low": 3426.64,
-     "prev_date": "2026-11-25",
-     "area_now": 125.07867064435217,
-     "area_prev": 503.0757736990297,
-     "area_div": false,
-     "dif_higher": false,
-     "shrink": 0,
-     "ok": false
-    },
-    "pattern": {
-     "small": false,
-     "streak": 0,
-     "no_new_low": true,
-     "body_pct": 53.18258571323694,
-     "engulf": false,
-     "big_yang": true,
-     "ok": true
-    },
-    "volume": {
-     "vol": 294315,
-     "vol_ma20": 304506.45,
-     "ratio": 0.9665312508158694,
-     "dry": false,
-     "mild_up": false,
-     "blowoff": false,
-     "pct": 1.9666583303624252,
-     "measured": true,
-     "ok": false
-    }
-   },
    {
     "d": "2026-12-10",
     "c": 3682.7,
@@ -1119,6 +1075,50 @@
      "pct": 1.2762375431069506,
      "measured": true,
      "ok": true
+    }
+   },
+   {
+    "d": "2026-12-14",
+    "c": 3665.67,
+    "score": 0,
+    "denom": 4,
+    "space": {
+     "pos60": 25.179871272213983,
+     "ma20": 3680.2745000000004,
+     "lower": 3500.731960363846,
+     "dev20": -0.396831812409655,
+     "below_lower": false,
+     "ok": false
+    },
+    "momentum": {
+     "prev_low": 3426.64,
+     "prev_date": "2026-11-25",
+     "area_now": 125.07867064435217,
+     "area_prev": 503.0757736990297,
+     "area_div": false,
+     "dif_higher": false,
+     "shrink": 0,
+     "ok": false
+    },
+    "pattern": {
+     "small": false,
+     "streak": 0,
+     "no_new_low": true,
+     "body_pct": 68.33583529916348,
+     "engulf": false,
+     "big_yang": false,
+     "ok": false
+    },
+    "volume": {
+     "vol": 327805,
+     "vol_ma20": 327350.8,
+     "ratio": 1.0013875023369425,
+     "dry": false,
+     "mild_up": false,
+     "blowoff": false,
+     "pct": -1.7167600611309175,
+     "measured": true,
+     "ok": false
     }
    }
   ]
