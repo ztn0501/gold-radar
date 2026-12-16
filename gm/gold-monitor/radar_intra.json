@@ -1,44 +1,44 @@
 {
  "h1": {
   "score": 1,
-  "space": false,
-  "momentum": false,
-  "pattern": true,
-  "detail": {
-   "pos": 48.3,
-   "shadow": 98.1,
-   "cross": false,
-   "diverge": false,
-   "engulf": false,
-   "close": 796.96,
-   "time": "2026-12-16 15:00:00"
-  }
- },
- "h4": {
-  "score": 0,
-  "space": false,
+  "space": true,
   "momentum": false,
   "pattern": false,
   "detail": {
-   "pos": 29.6,
-   "shadow": 38.0,
+   "pos": 5.1,
+   "shadow": 42.9,
    "cross": false,
    "diverge": false,
    "engulf": false,
-   "close": 796.96,
-   "time": "2026-12-16 15:00:00"
+   "close": 784.48,
+   "time": "2026-12-17 09:30:00"
+  }
+ },
+ "h4": {
+  "score": 1,
+  "space": true,
+  "momentum": false,
+  "pattern": false,
+  "detail": {
+   "pos": 2.6,
+   "shadow": 42.9,
+   "cross": false,
+   "diverge": false,
+   "engulf": false,
+   "close": 784.48,
+   "time": "2026-12-17 09:30:00"
   }
  },
  "gate": {
   "trend": "down",
   "allow": false,
   "label": "趋势向下，做T信号已关闭",
-  "close": 796.96,
-  "ma20d": 793.73,
-  "ma60d": 838.76,
-  "gap60": -4.98,
-  "bars": 121
+  "close": 784.48,
+  "ma20d": 793.59,
+  "ma60d": 836.81,
+  "gap60": -6.25,
+  "bars": 122
  },
- "generated": "2026-12-16 09:55:56",
+ "generated": "2026-12-16 19:02:09",
  "source": "沪金主力 AU0 60m（内盘时段，跨市场代理）"
 }
