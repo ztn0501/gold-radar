@@ -2001,7 +2001,7 @@
  "counts": {
   "crash_raw": 5,
   "crash": 5,
-  "mo_raw": 203,
+  "mo_raw": 204,
   "mo": 102,
   "novol": 20,
   "mo4": 13,
@@ -7145,6 +7145,31 @@
    },
    {
     "ratio": 0.4785140046312166,
+    "dry": true,
+    "mild": false,
+    "blow": false
+   }
+  ],
+  "5163": [
+   3,
+   {
+    "space": true,
+    "momentum": true,
+    "pattern": false,
+    "volume": true
+   },
+   {
+    "area_div": true,
+    "shrink": 0,
+    "dif_high": true
+   },
+   {
+    "streak": 1,
+    "engulf": false,
+    "body": 18.038268623444267
+   },
+   {
+    "ratio": 0.415756869616262,
     "dry": true,
     "mild": false,
     "blow": false
