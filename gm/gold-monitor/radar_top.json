@@ -1,25 +1,25 @@
 {
- "score": 2,
+ "score": 1,
  "space": false,
  "momentum": true,
- "pattern": true,
+ "pattern": false,
  "volume": false,
  "detail": {
-  "pos120": 18.2,
-  "dev20": -0.32,
-  "upper": 3830.55,
-  "close": 3658.0,
-  "ma20": 3669.65,
-  "below_ma20": true,
+  "pos120": 21.1,
+  "dev20": 0.59,
+  "upper": 3833.03,
+  "close": 3694.65,
+  "ma20": 3673.13,
+  "below_ma20": false,
   "touch_upper": false,
   "top_div": false,
   "red_shrink": true,
   "death": false,
-  "upper_shadow": 2.6,
-  "bear_engulf": true,
-  "ret3": -1.92,
-  "vr": 0.82
+  "upper_shadow": 36.8,
+  "bear_engulf": false,
+  "ret3": 0.79,
+  "vr": 0.85
  },
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "last_top3": null
 }
