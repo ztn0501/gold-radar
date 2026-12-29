@@ -10,13 +10,13 @@
   "lower_shadow": 254.8800000000001,
   "lower_shadow_pct": 5.473686018992971,
   "lower_share": 52.785486476411435,
-  "dif": 169.32117733707946,
-  "dea": 175.2886578406342,
-  "hist": -11.93496100710945,
+  "dif": 169.3210878226746,
+  "dea": 175.28852620186808,
+  "hist": -11.934876758386963,
   "div": {
    "prev_date": "2025-11-06",
    "prev_low": 3964.55,
-   "prev_dif": 20.677169245544974,
+   "prev_dif": 20.668105922381073,
    "lower_low": false,
    "higher_dif": true,
    "is": false
@@ -46,8 +46,8 @@
   ],
   "div_area": {
    "prev2_date": "2025-11-18",
-   "area_now": 57.96237774107888,
-   "area_prev": 72.36450365342012,
+   "area_now": 57.960776480125304,
+   "area_prev": 72.34515170246517,
    "lower_low": false,
    "smaller_area": true,
    "is": false
@@ -55,7 +55,7 @@
   "div_swing": {
    "prev_date": "2025-12-31",
    "prev_low": 4274.44,
-   "prev_dif": 65.51914293785558,
+   "prev_dif": 65.51865629015356,
    "lower_low": false,
    "higher_dif": true,
    "is": false
@@ -73,13 +73,13 @@
   "lower_shadow": 307.6199999999999,
   "lower_shadow_pct": 6.980828930886114,
   "lower_share": 70.40164778578784,
-  "dif": -101.64564499413973,
-  "dea": -10.45197435489563,
-  "hist": -182.3873412784882,
+  "dif": -101.64565104840858,
+  "dea": -10.451983258230623,
+  "hist": -182.3873355803559,
   "div": {
    "prev_date": "2025-12-31",
    "prev_low": 4274.44,
-   "prev_dif": 65.51914293785558,
+   "prev_dif": 65.51865629015356,
    "lower_low": true,
    "higher_dif": false,
    "is": false
@@ -109,8 +109,8 @@
   ],
   "div_area": {
    "prev2_date": "2026-02-17",
-   "area_now": 921.3066506315678,
-   "area_prev": 141.42397465243113,
+   "area_now": 921.3065126517233,
+   "area_prev": 141.42383038430495,
    "lower_low": true,
    "smaller_area": false,
    "is": false
@@ -118,7 +118,7 @@
   "div_swing": {
    "prev_date": "2026-03-03",
    "prev_low": 4996.33,
-   "prev_dif": 105.57857780579707,
+   "prev_dif": 105.57856002324206,
    "lower_low": true,
    "higher_dif": false,
    "is": false
@@ -136,13 +136,13 @@
   "lower_shadow": 39.909999999999854,
   "lower_shadow_pct": 0.9980119781442592,
   "lower_share": 25.611243021241016,
-  "dif": -115.85303673099315,
-  "dea": -100.55098426246361,
-  "hist": -30.604104937059077,
+  "dif": -115.8530367686717,
+  "dea": -100.55098431787309,
+  "hist": -30.604104901597225,
   "div": {
    "prev_date": "2026-06-11",
    "prev_low": 4023.85,
-   "prev_dif": -109.07694838198859,
+   "prev_dif": -109.07694845730839,
    "lower_low": true,
    "higher_dif": false,
    "is": false
@@ -172,8 +172,8 @@
   ],
   "div_area": {
    "prev2_date": "2026-05-28",
-   "area_now": 179.67898477893817,
-   "area_prev": 255.52699350384327,
+   "area_now": 179.67898433609759,
+   "area_prev": 255.52699247690563,
    "lower_low": true,
    "smaller_area": true,
    "is": true
@@ -181,7 +181,7 @@
   "div_swing": {
    "prev_date": "2026-06-11",
    "prev_low": 4023.85,
-   "prev_dif": -109.07694838198859,
+   "prev_dif": -109.07694845730839,
    "lower_low": true,
    "higher_dif": false,
    "is": false
@@ -199,13 +199,13 @@
   "lower_shadow": 22.090000000000146,
   "lower_shadow_pct": 0.5525552867959584,
   "lower_share": 38.23783970919188,
-  "dif": -57.16197808132165,
-  "dea": -49.64618075204117,
-  "hist": -15.031594658560962,
+  "dif": -57.161978081368034,
+  "dea": -49.646180752109665,
+  "hist": -15.031594658516738,
   "div": {
    "prev_date": "2026-08-03",
    "prev_low": 4019.05,
-   "prev_dif": -29.913573125271796,
+   "prev_dif": -29.9135731296401,
    "lower_low": true,
    "higher_dif": false,
    "is": false
@@ -235,8 +235,8 @@
   ],
   "div_area": {
    "prev2_date": "2026-09-28",
-   "area_now": 59.72114458338248,
-   "area_prev": 277.01316367921055,
+   "area_now": 59.721144582930506,
+   "area_prev": 277.01316367822176,
    "lower_low": true,
    "smaller_area": true,
    "is": true
@@ -244,7 +244,7 @@
   "div_swing": {
    "prev_date": "2026-10-07",
    "prev_low": 4066.36,
-   "prev_dif": -61.958126821647056,
+   "prev_dif": -61.95812682176347,
    "lower_low": true,
    "higher_dif": true,
    "is": true
