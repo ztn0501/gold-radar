@@ -571,6 +571,17 @@
    "r10": -5.82,
    "r20": -3.87,
    "mdd": -8.9
+  },
+  {
+   "date": "2026-12-01",
+   "seq": 3,
+   "close": 3606.41,
+   "gap": -10.87,
+   "deep": true,
+   "r5": 4.22,
+   "r10": 2.69,
+   "r20": -2.22,
+   "mdd": -2.22
   }
  ],
  "groups": {
@@ -597,14 +608,14 @@
    "mdd_w": -8.9
   },
   "3": {
-   "n": 9,
-   "w5": 22.2,
-   "a5": -0.37,
-   "w10": 44.4,
-   "a10": -0.27,
-   "w20": 55.6,
-   "a20": 0.65,
-   "mdd": -2.94,
+   "n": 10,
+   "w5": 30.0,
+   "a5": 0.09,
+   "w10": 50.0,
+   "a10": 0.03,
+   "w20": 50.0,
+   "a20": 0.36,
+   "mdd": -2.87,
    "mdd_w": -5.43
   },
   "4+": {
@@ -635,36 +646,36 @@
   "hold": 10
  },
  "cur": {
-  "date": "2026-12-30",
-  "close": 3526.4,
-  "ma60": 3850.25,
-  "gap": -8.41,
-  "score": 1,
+  "date": "2026-12-31",
+  "close": 3577.03,
+  "ma60": 3841.36,
+  "gap": -6.88,
+  "score": 2,
   "denom": 4,
   "space": true,
   "volMeasured": true,
   "momentum": false,
-  "pattern": false,
+  "pattern": true,
   "volume": false,
   "lit": false,
   "curSeq": null,
   "nextSeq": 4,
   "lastDate": "2026-12-01",
   "lastSeq": 3,
-  "sinceDays": 20,
+  "sinceDays": 21,
   "deep": true,
   "firstDate": "2026-10-26",
   "firstLow": 3978.12,
   "firstClose": 4016.97,
   "firstATR": 66.5,
   "stopLow": 3845.13,
-  "daysSinceFirst": 46,
+  "daysSinceFirst": 47,
   "roundEvents": 1,
   "goldDate": null,
   "goldGap": null,
   "exempt": false,
   "exemptWait": 20,
-  "ma20": 3674.79,
+  "ma20": 3670.62,
   "ma20Above60": false
  }
 }
