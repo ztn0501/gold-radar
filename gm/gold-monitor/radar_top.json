@@ -5,21 +5,21 @@
  "pattern": false,
  "volume": false,
  "detail": {
-  "pos120": 9.2,
-  "dev20": -3.69,
-  "upper": 3825.2,
-  "close": 3543.092,
-  "ma20": 3678.79,
+  "pos120": 7.9,
+  "dev20": -4.04,
+  "upper": 3832.81,
+  "close": 3526.396,
+  "ma20": 3674.79,
   "below_ma20": true,
   "touch_upper": false,
   "top_div": false,
   "red_shrink": false,
   "death": false,
-  "upper_shadow": 38.3,
+  "upper_shadow": 44.3,
   "bear_engulf": false,
-  "ret3": -2.24,
-  "vr": 0.61
+  "ret3": -3.03,
+  "vr": 0.74
  },
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "last_top3": null
 }
